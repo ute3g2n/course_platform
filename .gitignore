@@ -12,6 +12,9 @@
 
 # testing
 /coverage
+/.playwright-mcp/
+playwright-report/
+test-results/
 
 # next.js
 /.next/
@@ -22,7 +25,17 @@
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
+*.log
+*.local
+*.screenshot.png
+*-screenshot.png
+
+# local agent/tooling config
+/.claude/
+/.codex/
+.mcp.json
 
 # debug
 npm-debug.log*
